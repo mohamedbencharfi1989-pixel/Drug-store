@@ -25,6 +25,9 @@ jobs:
         with:
           gradle-version: '8.9'
 
+      - name: Extract Android project
+        run: unzip -o Stock_Epicerie_DT_Android_Project_v0.2.zip
+
       - name: Build APK
         working-directory: Stock_Epicerie_DT
         run: gradle assembleDebug
